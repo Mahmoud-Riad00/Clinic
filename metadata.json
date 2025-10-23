@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Copy of Clinic & Doctor ",
+  "description": "A responsive web application for browsing clinics and doctors, with a secure admin panel for management. Features include a public directory, a protected admin dashboard for CRUD operations, and a modern UI with dark/light mode support.",
+  "requestFramePermissions": []
+}
